@@ -40,7 +40,7 @@ All within a simple, clean interface.
 
 1. **Clone the repo**
    ```
-   git clone https://github.com/lijnati/solidity-insight-ai
+   git clone https://github.com/devnova777/solidity-insight-ai
    cd solidity-insight-ai
    ```
 2. **Install dependencies**
